@@ -31,7 +31,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\configuration.h
   hash: 2fad4521974b1681aded82ce3aec6738bc8f026f00246cc23d4655edbb3fd417
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\definitions.h
-  hash: 18ad6932e5bf57f9ef261d01d00d3503598b540c30137322b03cdf585b2f2090
+  hash: 037ed00386d6c36e3fb89cd3ef0fcfa0e59077de7c84c5d465a008af2268b2b1
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\device.h
   hash: a7307b47c912aeebd3dc44830c8c567914683bceda9c4472156aaf78d2a2f76a
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\device_cache.h
@@ -61,7 +61,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\exceptions.c
   hash: a565e8d25d218b3e1069267ae9cc317161d062683a27c64e3cb454757bb82fd9
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\initialization.c
-  hash: ba6f5f89b6d851f36fc60092e65b6e904cb2d5b76cddc3eab7b845618591acae
+  hash: bab4585a61483d39733df2cba8675428253105ef7fa12e99308312251c3c73b1
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\interrupts.c
   hash: 3e3aaab2da2ff6b07b0ae1adcee12a16d1c592341bca48b1356139e769b4cafd
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\interrupts.h

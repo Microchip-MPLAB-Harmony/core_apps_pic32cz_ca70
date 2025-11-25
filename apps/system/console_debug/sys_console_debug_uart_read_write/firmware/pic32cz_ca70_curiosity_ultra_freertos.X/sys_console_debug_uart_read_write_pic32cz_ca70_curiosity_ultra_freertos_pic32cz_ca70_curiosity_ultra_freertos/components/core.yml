@@ -1130,8 +1130,8 @@ data:
   userData:
     children:
     - attributes:
-        canvasHeight: '0'
-        canvasWidth: '0'
+        canvasHeight: '335'
+        canvasWidth: '617'
       type: GraphSettings
     - children:
       - attributes:

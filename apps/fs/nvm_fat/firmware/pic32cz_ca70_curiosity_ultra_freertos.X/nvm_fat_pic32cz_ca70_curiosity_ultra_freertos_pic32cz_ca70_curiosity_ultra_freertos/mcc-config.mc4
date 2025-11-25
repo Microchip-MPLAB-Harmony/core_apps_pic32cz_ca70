@@ -33,7 +33,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\configuration.h
   hash: 25f23254b034739168b5155c3ff793879e1075b25869e011add0f6edc8c50a7b
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\definitions.h
-  hash: 02cd976b270665bebffe09a4673496256a729f3013f45e318a7dc9f9eba612ae
+  hash: 8008bab6975415d4f166443189033cdcf0c9c242d6a60921a7060cadac30a483
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\device.h
   hash: a7307b47c912aeebd3dc44830c8c567914683bceda9c4472156aaf78d2a2f76a
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\device_cache.h
@@ -65,7 +65,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\freertos_hooks.c
   hash: c97b8f92ad60ff513a27ac7a27b3c6824b75005eb8f7b85fe5ae18deaf568c4e
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\initialization.c
-  hash: 220568d5dfb9c50e33999eac6b2c748a03a4f6371a46a2a0148e604a547179d3
+  hash: 59bfe0f0d4f675e13572783ade36d7c8ceac18e2537b6125457ccea00cdeae06
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\interrupts.c
   hash: 603da9dbe4cbdffa0bdd6059179614edd7019f092029a9a77675e8521bcff830
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\interrupts.h

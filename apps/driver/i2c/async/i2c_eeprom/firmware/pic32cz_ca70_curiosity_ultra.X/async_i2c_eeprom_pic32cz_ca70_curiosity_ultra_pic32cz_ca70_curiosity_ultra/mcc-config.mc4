@@ -28,7 +28,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\configuration.h
   hash: 9c61f5288599dc478bb078c5c615b40ab2235c79590ac0617bcbb59bac44e9e6
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\definitions.h
-  hash: 9831b4bf67a8cd985d2acfe0be96d53816378f225e1670f6f8fe65ab7688ce2d
+  hash: f186b587fb4892b1b43729962c4580b1d730f80de413338a5955b966ea16cfd9
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\device.h
   hash: a7307b47c912aeebd3dc44830c8c567914683bceda9c4472156aaf78d2a2f76a
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra\device_cache.h

@@ -58,15 +58,15 @@
 #include "peripheral/mpu/plib_mpu.h"
 #include "driver/memory/drv_memory.h"
 #include "peripheral/efc/plib_efc.h"
-#include "bsp/bsp.h"
 #include "peripheral/tc/plib_tc0.h"
+#include "bsp/bsp.h"
 #include "FreeRTOS.h"
 #include "task.h"
-#include "system/time/sys_time.h"
 #include "system/int/sys_int.h"
 #include "system/cache/sys_cache.h"
 #include "osal/osal.h"
 #include "system/debug/sys_debug.h"
+#include "system/time/sys_time.h"
 #include "app.h"
 
 

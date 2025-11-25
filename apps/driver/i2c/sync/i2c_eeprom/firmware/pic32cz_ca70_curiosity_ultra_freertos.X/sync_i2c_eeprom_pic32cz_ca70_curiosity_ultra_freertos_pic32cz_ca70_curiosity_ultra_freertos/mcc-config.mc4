@@ -31,7 +31,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\configuration.h
   hash: 4a358fa057d647191345c6e66f8c824b020c3985e150c25ea436c3dacb2a672b
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\definitions.h
-  hash: bf52e6f1bbe745d8199210b297031e3d1103075f91dd8e9be07b88e6fcc1f858
+  hash: 2e5b6781755f3f1d9a2e88a4cc7be7460fd70425f7a31a1753285b01e07a811f
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\device.h
   hash: a7307b47c912aeebd3dc44830c8c567914683bceda9c4472156aaf78d2a2f76a
 - file: ..\src\config\pic32cz_ca70_curiosity_ultra_freertos\device_cache.h

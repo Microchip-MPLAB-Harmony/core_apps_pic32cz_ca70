@@ -54,6 +54,7 @@
 #include "peripheral/efc/plib_efc.h"
 #include "peripheral/tc/plib_tc0.h"
 #include "bsp/bsp.h"
+#include "driver/i2c/drv_i2c.h"
 #include "system/time/sys_time.h"
 #include "driver/i2c/drv_i2c.h"
 #include "peripheral/uart/plib_uart1.h"
