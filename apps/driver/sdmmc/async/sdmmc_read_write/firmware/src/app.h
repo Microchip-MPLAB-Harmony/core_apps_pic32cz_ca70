@@ -73,8 +73,8 @@ extern "C" {
 // *****************************************************************************
 // *****************************************************************************
 
-/* Write and Read 60KB of Data */
-#define SDMMC_DATA_SIZE              (61440U)
+/* Write and Read 20KB of Data */
+#define SDMMC_DATA_SIZE              (20480U)
 #define SDMMC_BUFFER_SIZE            (SDMMC_DATA_SIZE / sizeof(uint32_t))
 
 #define GEOMETRY_TABLE_RD_ENTRY   (0)
